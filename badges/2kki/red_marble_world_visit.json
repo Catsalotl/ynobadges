@@ -4,7 +4,6 @@
   "reqType": "tag",
   "reqString": "red_marble_world_visit",
   "map": 2974,
-  "art": "",
-  "animated": true,
+  "art": "tophat",
   "batch": 208
 }

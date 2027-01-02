@@ -4368,8 +4368,8 @@
       "condition": "到达Overgrown Gate"
     },
     "robot_hand_hub": {
-      "name": "异常实体协议",
-      "description": "有趣的生命体扫描界面。",
+      "name": "GIVE UP, ROBOT.",
+      "description": "What you gonna do with that bean body of yours? Roll around? You can't call that body remotely useful. YOU DONT HAVE ANY LEGS!! OR ARMS!!",
       "condition": "在The Hand Hub的机器人身边使用非主流或者多边形效果。"
     },
     "jade_block_mounds": {
@@ -6558,7 +6558,8 @@
       "condition": "抵达New Japan Town中Cinnabar的房间"
     },
     "lezaxzasea_docks": {
-      "name": "漂浮灯笼",
+      "name": "Broken Lantern",
+      "description": "\"Say you need me. No, never mind, don't say it\"",
       "condition": "抵达Lezaxzasea Docks"
     },
     "elysium_pools": {
@@ -8170,8 +8171,8 @@
       "condition": "查看Abyssal Garden里深蓝色石头的所有反应"
     },
     "promnesic_terminal_visit": {
-      "name": "荒废公交车站",
-      "description": "一丝怀旧之情",
+      "name": "Summertime Trackside",
+      "description": "Only seven days to go, and then my summer vacation's over.",
       "condition": "抵达Promnesic Terminal"
     },
     "rose_church_pianist": {
@@ -8344,6 +8345,7 @@
     },
     "red_marble_world_visit": {
       "name": "红弹珠",
+      "description": "My insides are red, and so is the marble that grows within these walls.",
       "condition": "抵达Red Marbling World"
     },
     "phone": {
@@ -9531,13 +9533,14 @@
     },
     "2kki_autumnal_worlds": {
       "name": "金秋",
-      "condition": "抵达以下秋季主题世界：Fall Shoal、Autumn Docks、Autumn Park、Autumn Pastel Plains、Autumn Sky",
+      "condition": "抵达以下秋季主题世界：Fall Shoal、Autumn Docks、Autumn Park、Autumn Pastel Plains、Autumn Sky、Autumnal Ruins",
       "checkbox": {
         "fall_shoal": "Fall Shoal",
         "autumn_docks": "Autumn Docks",
         "visit_autumn_park": "Autumn Park",
         "autumn_pastel_plains": "Autumn Pastel Plains",
-        "autumn_sky": "Autumn Sky"
+        "autumn_sky": "Autumn Sky",
+        "autumn_ruins": "Autumnal Ruins"
       }
     },
     "visit_crimson_district": {
@@ -9726,8 +9729,8 @@
       "condition": "抵达Dim Floors的故障房间"
     },
     "blue_buildings_crow": {
-      "name": "展翅",
-      "description": "用这漆黑美丽的羽翼抵达云层之外",
+     "name": "Take Off for the Heavens",
+      "description": "Fly perfect wings; these skies are limitless",
       "condition": "在Perfect Blue Buildings的屋顶见证Giant Crow Event"
     },
     "streetlight_scenery": {
@@ -10006,7 +10009,7 @@
     },
     "visit_vacant_rooms": {
       "name": "像你一样的梦中人们的房间。",
-      "description": "\"透过尖角呼唤我的名字，我就会再次听到你的尖叫。\"",
+      "description": "Rooms of the isolated, & rooms of lost.",
       "condition": "抵达Vacant rooms"
     },
     "arctic_house_event": {
@@ -10214,6 +10217,8 @@
     },
     "ww_sea_bunny": {
       "name": "You Look Like Me!",
+      "description": "Let's be bunnies together!",
+      "description": "Let's be bunnies together!",
       "condition": "Interact with one of the sea bunnies in Watching Waters while using the Bunny Ears effect"
     },
     "drink_bench": {
@@ -10598,7 +10603,7 @@
       "condition": "获得黑风衣效果。若已获得，请返回Disposal获得该效果处。"
     },
     "flow_orekos": {
-      "name": "她的每个版本",
+      "name": "Oreko was Here",
       "condition": "在以下地点见到Oreko：Hospital、Orange Maze、Submarine World、Hole：Deadhole",
       "checkbox": {
         "flow_oreko_deadhole": "Hole：Deadhole",
@@ -14620,8 +14625,8 @@
       "condition": "抵达Bioluminescent Ocean"
     },
     "aquarium_in_the_skies": {
-      "name": "玻璃后的海",
-      "description": "爸爸快看！",
+      "name": "Daddy Was a Sailor...",
+      "description": "...and he gave me my black heart, the only man that could tear me apart.",
       "condition": "在Sunset Skyscrapers见证Aquarium事件"
     },
     "aitsuki_trenchcoat": {
@@ -14703,8 +14708,8 @@
       "condition": "获得效果Victim。若已解锁，请返回-30。"
     },
     "ly_visit_sunset_skyscrapers": {
-      "name": "ly_construct",
-      "description": "Aitsuki的个人模组。",
+      "name": "Morning Apartments",
+      "description": "It's quietly cold",
       "condition": "抵达Sunset Skyscapers"
     },
     "ly_blooming_passage_kiko": {
@@ -14733,8 +14738,8 @@
       "condition": "在Foam World中杀掉Hamigaki-san之后在电视旁边装备效果Meat Cleaver"
     },
     "ly_copper_world_screen_event": {
-      "name": "铜人",
-      "description": "奇迹般地，你的画廊并没有瞬间破坏他的存在。",
+      "name": "Default Copper",
+      "description": "Hey, hey! I'm not bleeding anymore! Haha, nice development.",
       "condition": "在Copper World见证全屏事件"
     },
     "ly_visit_mid_cat_bog": {

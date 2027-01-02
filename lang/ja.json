@@ -4370,8 +4370,8 @@
       "condition": "光と水面に到達する"
     },
     "robot_hand_hub": {
-      "name": "不規則なエンティティプロトコル",
-      "description": "魅力的な生命体・スキャニングインターフェイス。",
+      "name": "GIVE UP, ROBOT.",
+      "description": "What you gonna do with that bean body of yours? Roll around? You can't call that body remotely useful. YOU DONT HAVE ANY LEGS!! OR ARMS!!",
       "condition": "青い腕の通路にいる電気を持った人にポリゴンかマージナルを使用する"
     },
     "jade_block_mounds": {
@@ -6560,7 +6560,8 @@
       "condition": "頽廃ネオメトロ:少女の部屋に到達する"
     },
     "lezaxzasea_docks": {
-      "name": "浮かぶ灯篭",
+      "name": "Broken Lantern",
+      "description": "\"Say you need me. No, never mind, don't say it\"",
       "condition": "レザック桟道に到達する"
     },
     "elysium_pools": {
@@ -8172,8 +8173,8 @@
       "condition": "深淵庭:青い板地帯で、青い顔板のすべてのエフェクト反応を見る"
     },
     "promnesic_terminal_visit": {
-      "name": "廃れたバス停",
-      "description": "少し懐かしいね。",
+      "name": "Summertime Trackside",
+      "description": "Only seven days to go, and then my summer vacation's over.",
       "condition": "ルインステーション:草原に到達する"
     },
     "rose_church_pianist": {
@@ -8346,6 +8347,7 @@
     },
     "red_marble_world_visit": {
       "name": "レッドマーブル",
+      "description": "My insides are red, and so is the marble that grows within these walls.",
       "condition": "レッドマーブル世界に到達する"
     },
     "phone": {
@@ -9539,13 +9541,14 @@
     },
     "2kki_autumnal_worlds": {
       "name": "黄金の季節",
-      "condition": "以下の秋の世界に到達する: 秋穂浅瀬、幻想の島々、秋津公園、秋霖への主観、天秋",
+      "condition": "以下の秋の世界に到達する: 秋穂浅瀬、幻想の島々、秋津公園、秋霖への主観、天秋、紅葉遺跡",
       "checkbox": {
         "fall_shoal": "秋穂浅瀬",
         "autumn_docks": "幻想の島々",
         "visit_autumn_park": "秋津公園",
         "autumn_pastel_plains": "秋霖への主観",
-        "autumn_sky": "天秋"
+        "autumn_sky": "天秋",
+        "autumnal_Ruins": "紅葉遺跡"
       }
     },
     "visit_crimson_district": {
@@ -9734,8 +9737,8 @@
       "condition": "ラスターレイヤー:バグ領域に到達する"
     },
     "blue_buildings_crow": {
-      "name": "翼を広げて",
-      "description": "その美しい黒い翼で、雲の彼方まで飛んでいこう",
+     "name": "Take Off for the Heavens",
+      "description": "Fly perfect wings; these skies are limitless",
       "condition": "青いビル群:屋上で大烏の背に乗る"
     },
     "streetlight_scenery": {
@@ -10014,7 +10017,7 @@
     },
     "visit_vacant_rooms": {
       "name": "あなたと同じように、夢見る者たちの部屋。",
-      "description": "\"Call my name through the cream, & i'll hear you scream again.\"",
+      "description": "Rooms of the isolated, & rooms of lost.",
       "condition": "部屋の群れに到達する"
     },
     "arctic_house_event": {
@@ -10222,6 +10225,7 @@
     },
     "ww_sea_bunny": {
       "name": "わたしにそっくり！",
+      "description": "Let's be bunnies together!",
       "condition": "うさみみのエフェクトを装備して、悲蒼海にいるうさぎウミウシに話しかける"
     },
     "drink_bench": {
@@ -10606,7 +10610,7 @@
       "condition": "くろフードのエフェクトを入手する。すでに入手している場合は、浴室の見つけた場所に行く。"
     },
     "flow_orekos": {
-      "name": "あらゆる彼女",
+      "name": "Oreko was Here",
       "condition": "病室、オレンジ回路、海底砂漠またはオレンジ、deadholeでオレ子を見る",
       "checkbox": {
         "flow_oreko_deadhole": "deadhole",
@@ -14632,8 +14636,8 @@
       "condition": "Bioluminescent Oceanに到達する"
     },
     "aquarium_in_the_skies": {
-      "name": "ガラス越しの大海",
-      "description": "ねえ見てパパ！",
+      "name": "Daddy Was a Sailor...",
+      "description": "...and he gave me my black heart, the only man that could tear me apart.",
       "condition": "Sunset SkyscrapersでAquariumイベントを見る"
     },
     "aitsuki_trenchcoat": {
@@ -14715,8 +14719,8 @@
       "condition": "被害者のエフェクトを入手する、すでに入手している場合は-30にもう一度行く。"
     },
     "ly_visit_sunset_skyscrapers": {
-      "name": "ly_construct",
-      "description": "あいつきのオリジナルMOD",
+      "name": "Morning Apartments",
+      "description": "It's quietly cold",
       "condition": "Sunset Skyscrapersに到達する"
     },
     "ly_blooming_passage_kiko": {
@@ -14745,8 +14749,8 @@
       "condition": "Foam WorldでHamigaki-sanを殺した後にTVの近くで肉切り包丁のエフェクトになる"
     },
     "ly_copper_world_screen_event": {
-      "name": "銅人間",
-      "description": "奇跡的に、彼の目の前であなたのギャラリーはすぐに崩れ落ちたりはしなかった。",
+      "name": "Default Copper",
+      "description": "Hey, hey! I'm not bleeding anymore! Haha, nice development.",
       "condition": "Copper Worldで踊りのイベントを見る"
     },
     "ly_visit_mid_cat_bog": {

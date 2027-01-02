@@ -3,6 +3,7 @@
   "reqType": "tag",
   "reqString": "aquarium_in_the_skies",
   "map": 110,
-  "art": "",
+  "art": "starbits",
+  "animated": true,
   "batch": 209
 }
